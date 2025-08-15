@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>RideWise - Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="module" src="firebase.js" defer></script>
+</head>
+<body>
+  <nav>
+    <div class="logo">RideWise</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="compare.html">Compare</a></li>
+      <li><a href="about.html">About Us</a></li>
+    </ul>
+    <button id="loginBtn">Sign in with Google</button>
+    <button id="logoutBtn" style="display:none;">Logout</button>
+  </nav>
+
+  <section class="hero">
+    <h1>Welcome to RideWise</h1>
+    <p>Compare fare prices across Ola, Uber, and Rapido — quickly and fairly.</p>
+    <a href="compare.html" class="cta">Get Started</a>
+  </section>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      const heroSection = document.querySelector('.hero');
+      heroSection.classList.add('visible');
+    });
+  </script>
+</body>
+</html>
+

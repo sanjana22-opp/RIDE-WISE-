@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About RideWise</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f4f7fc;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    nav {
+      background: linear-gradient(to right, #1e3c72, #2a5298);
+      padding: 1rem 2rem;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.6rem;
+      font-weight: 600;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav ul li a.active {
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 960px;
+      margin: 3rem auto;
+      background: white;
+      padding: 3rem 2rem;
+      border-radius: 14px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      color: #1e3c72;
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      margin-top: 2rem;
+      color: #2a5298;
+    }
+
+    p {
+      line-height: 1.8;
+      font-size: 1.1rem;
+    }
+
+    .button-nav {
+      display: flex;
+      justify-content: center;
+      margin-top: 3rem;
+    }
+
+    .button-nav a {
+      background: #2a5298;
+      color: white;
+      padding: 0.75rem 1.5rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 500;
+      margin: 0 1rem;
+      transition: background 0.3s ease;
+    }
+
+    .button-nav a:hover {
+      background: #1e3c72;
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 0.9rem;
+      color: #777;
+      padding: 1rem 0;
+      margin-top: 3rem;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">RideWise</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="compare.html">Compare</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1>What is RideWise?</h1>
+    <p>
+      <strong>RideWise</strong> is your smart travel companion that compares fare estimates from platforms like 
+      <strong>Uber</strong>, <strong>Ola</strong>, and <strong>Rapido</strong> — all in one place. Whether you’re booking a cab, an auto, or a bike,
+      RideWise helps you pick the best ride for your route and budget.
+    </p>
+
+    <h2>Why It Matters</h2>
+    <p>
+      In today's busy cities, ride prices vary significantly across providers. One app might charge ₹150 for a route, 
+      while another charges ₹90 for the same! But users often don’t check every app — they pick the first or most familiar.
+    </p>
+    <p>
+      RideWise solves this by giving you a bird’s-eye view of prices across all three platforms at once — saving you both 
+      time and money. It empowers you with choice, transparency, and control over your commute.
+    </p>
+
+    <h2>Who It's For</h2>
+    <p>
+      This project is built for students, working professionals, travelers — anyone who uses ride-hailing apps regularly 
+      and wants the best fare every time.
+    </p>
+
+    <div class="button-nav">
+      <a href="story.html">Next: The Story Behind RideWise →</a>
+    </div>
+  </main>
+
+  <div class="footer">
+    &copy; 2025 RideWise | Designed & Built by Sanjana
+  </div>
+
+</body>
+</html>
